@@ -1,0 +1,29 @@
+h1{text-align: center; font-size: 50px;
+    color: #4f2a0f; font-style: italic;}
+h2{font-size: 35px; color: #921717;font-style: oblique;}
+
+h3{font-size: 35px; color: darkred;font-style: oblique;}
+
+h4{font-size: 35px;color: #921717;font-style: oblique;}
+
+h5{font-size: 35px;color: #921717;font-style: oblique;}
+
+h6{text-align: center; font-size: 50px;
+    color: #4f2a0f; font-style: italic;}
+h8{font-size: 45px;color: rgba(187, 93, 25, 0.86); font-style: oblique;}
+
+p{font-size: 35px;}
+
+.cinnamon{background-color: rgba(248, 201, 226, 0.62);}
+
+td{font-size: 35px;}
+
+.ingredients{ vertical-align: top;}
+
+.graph{font-size: 25px;}
+
+.how{font-size: 25px;
+    padding:50px;}
+
+.bunny{background-color: rgba(133, 69, 22, 0.28);}
+
